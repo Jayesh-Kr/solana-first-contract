@@ -77,6 +77,8 @@ Since `cargo build-sbf` doesn't work directly on Windows or macOS:
 2. Start a local Solana validator (in a separate terminal):
    ```bash
    solana-test-validator
+   # OR
+   solana-test-validator --reset
    ```
 
 3. Set the Solana RPC URL (in your deployment terminal):
@@ -93,6 +95,10 @@ Since `cargo build-sbf` doesn't work directly on Windows or macOS:
    ```bash
    solana balance
    ```
+- If you don't have a keypair generate
+    ```bash
+    solana-keygen new
+    ```
 
 5. If you need SOL tokens for deployment:
    ```bash
